@@ -2,7 +2,7 @@
 `ski-comb` is a compiler from lambda expression to SKI-combinator.
 
 ## How to use
-This code works only on `ghci`. (No main modules are in this code)
+This code works only on `ghci`. (No main modules are in this code)<br>
 You can run this by executing `ghci SKICC.hs`.
 Here is some example:
 ```
